@@ -17,7 +17,7 @@ spec:
     spec:
       containers:
         - name: frontend
-          image: ghcr.io/mulikshivam02/helloworld-devops/frontend:latest
+          image: ghcr.io/mulikshivam02/microservised_based/frontend:b9b857bf909cc8ee51cd8c9e07a4fd99415ff380
           ports:
             - containerPort: 80
           resources:
