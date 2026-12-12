@@ -1,0 +1,16 @@
+node_modules
+npm-debug.log
+.env
+.env.*
+!.env.example
+.git
+.gitignore
+README.md
+*.log
+
+# Tests and tooling are not part of the runtime image
+test
+__mocks__
+coverage
+jest.config.js
+eslint.config.js
